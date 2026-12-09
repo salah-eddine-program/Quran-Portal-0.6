@@ -1,0 +1,33 @@
+{
+  "name": "quran-portal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "بوابة القرآن الكريم والمحتوى الإسلامي",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "check:export": "node scripts/check-export.mjs",
+    "sync": "node scripts/build-features.mjs && node scripts/sync-assets.mjs",
+    "check:sync": "node scripts/build-features.mjs --check && node scripts/sync-assets.mjs --check",
+    "prebuild": "node scripts/build-features.mjs && node scripts/sync-assets.mjs",
+    "test": "node scripts/check-js.mjs",
+    "build:features": "node scripts/build-features.mjs"
+  },
+  "dependencies": {
+    "next": "^15.5.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.7.0",
+    "eslint": "^9.0.0",
+    "eslint-config-next": "^15.5.0",
+    "@eslint/eslintrc": "^3.0.0"
+  }
+}
