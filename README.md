@@ -11,9 +11,9 @@
 > **English:** Quran Portal is a responsive, Arabic-first (RTL) web application for reading and listening to the Quran, exploring tafsir, adhkar, learning resources and prayer-time tools. It is built with Next.js, React and TypeScript and deployed as a static website.
 
 <p align="center">
-  <a href="https://salah-eddine-program.github.io/Quran-Portal-0.5/"><strong>🌐 تجربة البوابة مباشرة</strong></a>
+  <a href="https://salah-eddine-program.github.io/Quran-Portal-0.6/"><strong>🌐 تجربة البوابة مباشرة</strong></a>
   ·
-  <a href="https://github.com/salah-eddine-program/Quran-Portal-0.5"><strong>مستودع GitHub</strong></a>
+  <a href="https://salah-eddine-program.github.io/Quran-Portal-0.6/"><strong>مستودع GitHub</strong></a>
 </p>
 
 ---
